@@ -18,3 +18,11 @@ updates:
     commit-message:
       prefix: 'fix(deps)'
       prefix-development: 'chore(deps)'
+    groups:
+      # vite-plus bundles exact vite and vitest versions that package.json pins beside it; they move in one update
+      vite-plus:
+        patterns:
+          - 'vite-plus'
+          - 'vite'
+          - 'vitest'
+          - '@vitest/*'
