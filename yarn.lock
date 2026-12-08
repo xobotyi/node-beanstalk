@@ -4325,7 +4325,9 @@ __metadata:
     rimraf: "npm:^6.1.4"
     semantic-release: "npm:^26.0.1"
     typescript: "npm:^7.0.2"
-    vite-plus: "npm:^1.9.0"
+    vite: "npm:@voidzero-dev/vite-plus-core@8.4.0"
+    vite-plus: "npm:1.9.0"
+    vitest: "npm:5.1.2"
   languageName: unknown
   linkType: soft
 
@@ -6555,7 +6557,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite-plus@npm:^1.9.0":
+"vite-plus@npm:1.9.0":
   version: 1.9.0
   resolution: "vite-plus@npm:1.9.0"
   dependencies:
