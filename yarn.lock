@@ -1225,31 +1225,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@semantic-release/npm@npm:^14.0.0":
-  version: 14.0.0
-  resolution: "@semantic-release/npm@npm:14.0.0"
-  dependencies:
-    "@actions/core": "npm:^3.0.0"
-    "@semantic-release/error": "npm:^4.0.0"
-    aggregate-error: "npm:^5.0.0"
-    env-ci: "npm:^11.2.0"
-    execa: "npm:^9.0.0"
-    fs-extra: "npm:^11.0.0"
-    lodash-es: "npm:^4.17.21"
-    nerf-dart: "npm:^1.0.0"
-    normalize-url: "npm:^9.0.0"
-    npm: "npm:^12.2.1"
-    rc: "npm:^1.2.8"
-    read-pkg: "npm:^10.0.0"
-    registry-auth-token: "npm:^5.0.0"
-    semver: "npm:^7.1.2"
-    tempy: "npm:^3.0.0"
-  peerDependencies:
-    "@semantic-release/core": ">=1.0.0"
-  checksum: 10c0/8a7e384050248dbf8d8fa76d4e236e6e2deea36b7a56feaea12d54c04e2c2a1c0fd78457bbfa821b7ecbc4b12733498b1a6ff15a7173496ec748b4e501acbf18
-  languageName: node
-  linkType: hard
-
 "@semantic-release/npm@npm:^14.0.0-beta.2":
   version: 14.0.0-beta.2
   resolution: "@semantic-release/npm@npm:14.0.0-beta.2"
@@ -1272,6 +1247,31 @@ __metadata:
   peerDependencies:
     semantic-release: ">=20.1.0"
   checksum: 10c0/569ce386cc636c7206048f152c6c684ce34339ed1e69aaa0b22b8365e98053583db4a95126160cce732f5bf049d75bd356b46aff05e192402e1b446c0af39dde
+  languageName: node
+  linkType: hard
+
+"@semantic-release/npm@npm:^14.0.1":
+  version: 14.0.1
+  resolution: "@semantic-release/npm@npm:14.0.1"
+  dependencies:
+    "@actions/core": "npm:^3.0.0"
+    "@semantic-release/error": "npm:^4.0.0"
+    aggregate-error: "npm:^5.0.0"
+    env-ci: "npm:^11.2.0"
+    execa: "npm:^10.0.0"
+    fs-extra: "npm:^11.0.0"
+    lodash-es: "npm:^4.17.21"
+    nerf-dart: "npm:^1.0.0"
+    normalize-url: "npm:^9.0.0"
+    npm: "npm:^12.2.1"
+    rc: "npm:^1.2.8"
+    read-pkg: "npm:^10.0.0"
+    registry-auth-token: "npm:^5.0.0"
+    semver: "npm:^7.1.2"
+    tempy: "npm:^3.0.0"
+  peerDependencies:
+    "@semantic-release/core": ">=1.0.0"
+  checksum: 10c0/4698b7f64f92fa2fb75fc4663f24acb56bf382dcad44b35e72b650da90c6bbaab5cb5527a3c77cc0d5d7e7ca9151b8d2fc3bdc2b5deb9103d250b96559e8a89a
   languageName: node
   linkType: hard
 
@@ -4453,7 +4453,7 @@ __metadata:
   resolution: "node-beanstalk@workspace:."
   dependencies:
     "@semantic-release/github": "npm:^13.0.0"
-    "@semantic-release/npm": "npm:^14.0.0"
+    "@semantic-release/npm": "npm:^14.0.1"
     "@types/node": "npm:^26.6.12"
     "@ver0/oxlint-config": "npm:^2.0.4"
     "@vitest/coverage-v8": "npm:4.1.11"
