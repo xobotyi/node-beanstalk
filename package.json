@@ -50,7 +50,7 @@
 		"@types/node": "^26.6.12",
 		"@ver0/oxlint-config": "^2.0.4",
 		"@vitest/coverage-v8": "4.1.11",
-		"conventional-changelog-conventionalcommits": "^10.4.2",
+		"conventional-changelog-conventionalcommits": "^10.4.3",
 		"rimraf": "^6.1.5",
 		"semantic-release": "^26.0.3",
 		"typescript": "^7.1.2",
