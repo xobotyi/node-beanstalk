@@ -2447,12 +2447,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"conventional-changelog-conventionalcommits@npm:^10.4.2":
-  version: 10.4.2
-  resolution: "conventional-changelog-conventionalcommits@npm:10.4.2"
+"conventional-changelog-conventionalcommits@npm:^10.4.3":
+  version: 10.4.3
+  resolution: "conventional-changelog-conventionalcommits@npm:10.4.3"
   dependencies:
     "@conventional-changelog/template": "npm:^1.4.2"
-  checksum: 10c0/952704d40c70371e1fe3062b4950a595f07207660d70518e00d32b59c6effd174af4b41d2985c2480327c4ec9b221f3c1d6d5dbc6a6e377a8f4d15f5499301f7
+  checksum: 10c0/08ca2acee2b4e428cbc2d4784d32852ec60b72c8c74fbd87e1aabf567f781d036658531966e4de86c74622792e24443cad7bd5b8fbe903b5dca9a5179a458a61
   languageName: node
   linkType: hard
 
@@ -4300,7 +4300,7 @@ __metadata:
     "@types/node": "npm:^26.6.12"
     "@ver0/oxlint-config": "npm:^2.0.4"
     "@vitest/coverage-v8": "npm:4.1.11"
-    conventional-changelog-conventionalcommits: "npm:^10.4.2"
+    conventional-changelog-conventionalcommits: "npm:^10.4.3"
     js-yaml: "npm:^5.6.1"
     rimraf: "npm:^6.1.5"
     semantic-release: "npm:^26.0.3"
