@@ -48,7 +48,7 @@
 		"@semantic-release/github": "^13.0.2",
 		"@semantic-release/npm": "^14.0.1",
 		"@types/node": "^26.6.12",
-		"@ver0/oxlint-config": "^2.0.4",
+		"@ver0/oxlint-config": "^2.0.5",
 		"@vitest/coverage-v8": "4.1.11",
 		"conventional-changelog-conventionalcommits": "^10.4.3",
 		"rimraf": "^6.1.6",
