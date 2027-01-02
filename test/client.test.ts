@@ -416,7 +416,6 @@ describe('Client', () => {
 
 			expect(c.isWorking).toBe(false);
 
-			// @ts-expect-error we're mocking private method so obviously TS is unhappy.
 			const readCommandResponseMock = vi.spyOn(c, 'readCommandResponse') as MockInstance<Client['readCommandResponse']>;
 
 			readCommandResponseMock.mockImplementation(
@@ -445,7 +444,6 @@ describe('Client', () => {
 
 			expect(c.queueSize).toBe(0);
 
-			// @ts-expect-error we're mocking private method so obviously TS is unhappy.
 			const readCommandResponseMock = vi.spyOn(c, 'readCommandResponse') as MockInstance<Client['readCommandResponse']>;
 
 			readCommandResponseMock.mockImplementation(
@@ -682,7 +680,6 @@ describe('Client', () => {
 		const serializer = new JsonSerializer();
 		const c = new Client({serializer}, conn);
 
-		// @ts-expect-error we're mocking private method so obviously TS is unhappy.
 		const readCommandResponseMock = vi.spyOn(c, 'readCommandResponse') as MockInstance<Client['readCommandResponse']>;
 		const dispatchCommand = c['dispatchCommand'].bind(c);
 
@@ -895,7 +892,6 @@ describe('Client', () => {
 			conn,
 		);
 
-		// @ts-expect-error we're mocking private method so obviously TS is unhappy.
 		const dispatchCommandMock = vi.spyOn(c, 'dispatchCommand') as MockInstance<Client['dispatchCommand']>;
 
 		beforeEach(() => {
@@ -1858,7 +1854,6 @@ describe('Client', () => {
 			conn,
 		);
 
-		// @ts-expect-error we're mocking private method so obviously TS is unhappy.
 		const readCommandResponseMock = vi.spyOn(c, 'readCommandResponse') as MockInstance<Client['readCommandResponse']>;
 
 		const buried: CommandResponse = {status: ResponseStatus.BURIED, headers: ['100500']};
