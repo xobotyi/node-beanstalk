@@ -14,7 +14,9 @@ jobs:
     runs-on: ubuntu-latest
     if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event != 'pull_request'
     permissions:
-      contents: read
+      contents: write
+      issues: write
+      pull-requests: write
       # required for npm trusted publishing (OIDC)
       id-token: write
     steps:
@@ -22,19 +24,25 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.workflow_run.head_sha }}
-          # the job token is read-only; releases and tags are created with the GH_TOKEN PAT from env
+          # constraint: the install and build steps run third-party code, which must not find the job token in the git
+          # configuration
           persist-credentials: false
       - name: 'Setup Vite+'
         uses: voidzero-dev/setup-vp@4cbb64a53e7dfdd97c7d96a8ba859a70b38ed060 # v1.23.3
         with:
           node-version: 'lts'
           cache: true
+          # installed explicitly below, to keep the lockfile immutable
+          run-install: false
+
       - name: 'Install dependencies'
         run: vp install --frozen-lockfile
+
       - name: 'Build'
-        run: yarn build
+        run: vp run build
+
       - name: 'Release'
         env:
-          # PAT instead of GITHUB_TOKEN so the published release can trigger downstream workflows
-          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
+          # constraint: semantic-release adds the x-access-token prefix, which git needs with a job token, only for this name
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: vp exec semantic-release
