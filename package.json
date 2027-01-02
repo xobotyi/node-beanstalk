@@ -49,12 +49,17 @@
 		"@semantic-release/npm": "^14.0.1",
 		"@types/node": "^26.6.12",
 		"@ver0/oxlint-config": "^2.0.5",
-		"@vitest/coverage-v8": "4.1.11",
+		"@vitest/coverage-v8": "5.1.2",
 		"conventional-changelog-conventionalcommits": "^10.4.3",
 		"rimraf": "^6.1.6",
 		"semantic-release": "^26.0.3",
 		"typescript": "^7.1.2",
-		"vite-plus": "^0.3.3"
+		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+		"vite-plus": "1.12.0",
+		"vitest": "5.1.2"
+	},
+	"resolutions": {
+		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000"
 	},
 	"engines": {
 		"node": ">=24"
